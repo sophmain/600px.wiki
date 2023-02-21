@@ -11,10 +11,11 @@
 * Users can add/delete photos belonging to any user from their own gallieries
 * Users can delete galleries
 
-## 3. Profile
-* Users will create a profile on sign up
-* User can view all user's profiles
-* Users can edit their own profiles
+## 3. Likes
+* Users can view all their liked images on a single page
+* Users can view the number of likes on any user's image
+* User can add a like to any user's image
+* Users can remove a like from any user's image they have liked
 
 ## 4. Comments
 * Users can leave comments on all photos
