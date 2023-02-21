@@ -89,7 +89,7 @@
 
 * I want to be able to follow and unfollow other users.
 * I want other users to have the option to follow and unfollow me.
-* From my `/profile` page, I want to be able to open a modal to view a list of my followers/following
+* From my `/:profileId` page, I want to be able to open a modal to view a list of my followers/following
 
 ## Profile
 
