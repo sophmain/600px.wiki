@@ -55,7 +55,7 @@
 
 ## Galleries
 
-* I want to be able to create a gallery to add photos of the same theme. 
+* I want to be able to create a gallery to add photos of my choosing. 
 * I want to be able to view my gallery and the galleries of other users from their profile pages or the gallery page. 
 * I want to be able to add/remove photos from my gallery (my own photos or the photos of other users).
 * I want to be able to delete a gallery which will not delete the photos inside the gallery. 
