@@ -16,9 +16,13 @@
 * User can view all user's profiles
 * Users can edit their own profiles
 
-## 3. Comments
+## 4. Comments
 * Users can leave comments on all photos
 * Users can delete/edit their own comments
 * Users can delete other user's comments on their own photos
 
+## 5. Search- BONUS
+* Users can search for images by name and description
 
+## 6. Follow- BONUS
+* Users can follow each other and see a list of their following/followers from their profile
